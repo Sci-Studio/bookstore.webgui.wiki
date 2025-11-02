@@ -15,3 +15,5 @@
 > * In GitHub repository -> Settings -> Secrets and Variables -> Actions,https://github.com/Sci-Studio/bookstore.webgui/settings/secrets/actions, you will find Azure static web app token (this allows communication of GitHub with Azure for deployment)
 > * Add `VITE_API_BASE` to repository secrets and its value should be the URL for the API web app e.g. https://bookstore-api.azurewebsites.net, very important, adding the URL to Azure static web app environment variables will not work since env variables are resolved at build time in static app. so GitHub actions needs to know it. 
 > * Add also `VITE_API_BASE` to Azure, go to resource(static web app, bookstore-web), left hand side, Settings -> Environment Variables, Add `VITE_API_BASE` where its value is the URL of API Web App. 
+
+For reference https://www.youtube.com/watch?v=cIStcPXjxKI

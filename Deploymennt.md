@@ -11,4 +11,4 @@
 > * Deployment configuration select West Europe (preferably same location as API and database)
 > * Review and Create 
 > * This will create in repository .github/workflows where a yml file contains build actions, and CI/CD action will be created
-> * In GitHub repository -> Settings -> Actions, you will find 
+> * In GitHub repository -> Settings -> Secrets and Variables -> Actions, you will find Azure 
